@@ -415,6 +415,7 @@
     const sombraTampa = $("#tampa-sombra"), luz = $("#luz");
     const titulo = $(".titulo"), intro = $(".intro"), painel = $("#do-dia"), rolar = $(".rolar");
     const [l1, l2] = $$(".l", titulo);
+    const barra = $("#progresso");
     raiz.classList.add("mov");
 
     const lerp = (a, b, t) => a + (b - a) * t;
@@ -478,7 +479,7 @@
       if (!rodando) { rodando = true; requestAnimationFrame(passo); }
     }
     function passo() {
-      p += (alvoP - p) * 0.2;
+      p += (alvoP - p) * 0.12;
       cx += (px - cx) * 0.08; cy += (py - cy) * 0.08;
       const parado = Math.abs(alvoP - p) < 0.0004 && Math.abs(px - cx) < 0.002 && Math.abs(py - cy) < 0.002;
       if (parado) p = alvoP;
@@ -487,6 +488,7 @@
     }
     function pinta() {
       const q = quadro(largo ? Q.largo : Q.estreito, p);
+      barra.style.transform = `scaleX(${p.toFixed(4)})`;
       pose.style.transform = `translate3d(${(q.x * W).toFixed(1)}px, ${(q.y * H).toFixed(1)}px, 0) scale(${(q.s * base).toFixed(4)})`;
       marmita.style.transform = `rotateX(${(q.rx - cy * 4).toFixed(2)}deg) rotateY(${(cx * 5).toFixed(2)}deg) rotateZ(${q.rz.toFixed(2)}deg)`;
 

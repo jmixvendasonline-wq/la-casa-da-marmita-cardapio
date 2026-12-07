@@ -81,6 +81,7 @@
 <!-- =============== ABERTURA: a marmita abre com o scroll =============== -->
 <section class="abertura" id="inicio" aria-labelledby="titulo">
   <div class="cena">
+    <div class="progresso" aria-hidden="true"><i id="progresso"></i></div>
     <h1 class="titulo" id="titulo" aria-label="La Casa da Marmita">
       <span class="l l1"><i>La Casa</i></span>
       <span class="l l2"><i>da Marmita</i></span>
@@ -101,7 +102,7 @@
     </div>
 
     <div class="intro">
-      <p class="chamada">Em Perdizes, MG. Monte seu pedido aqui e envie pelo WhatsApp.</p>
+      <p class="chamada"><b>Sabor e qualidade em cada refeição.</b> Disk entregas em Perdizes, MG: monte seu pedido aqui e envie pelo WhatsApp.</p>
       <ul class="tags" aria-label="Atalhos do cardápio">
         <li><a href="#cat-marmitex">Marmitex</a></li>
         <li><a href="#cat-lanches">Lanches</a></li>
@@ -204,16 +205,20 @@
     </div>
     <div class="local">
       <div class="local-palco">
+        <div class="local-reserva">
+          <p>Veja a fachada e o caminho direto no Google Maps.</p>
+          <a class="btn-linha" href="https://www.google.com/maps/search/?api=1&query=LA%20CASA%20DA%20MARMITA&query_place_id=ChIJe9QZGDT7r5QRbU7HLgOXHZs" target="_blank" rel="noopener">Abrir no Google Maps</a>
+        </div>
         <iframe class="on" data-local-quadro="rua" title="Fachada da La Casa da Marmita, vista da rua no Google Maps" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"
           src="https://maps.google.com/maps?q=&layer=c&cbll=-19.3485906,-47.2966656&cbp=11,0,0,0,0&hl=pt-BR&output=svembed"></iframe>
         <iframe data-local-quadro="mapa" title="Mapa: La Casa da Marmita em Perdizes, MG" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
           src="https://maps.google.com/maps?q=-19.3485906,-47.2966656&z=17&hl=pt-BR&output=embed"></iframe>
+        <div class="local-abas" role="tablist" aria-label="Ver o local">
+          <button type="button" role="tab" aria-selected="true" data-local-aba="rua">Fachada</button>
+          <button type="button" role="tab" aria-selected="false" data-local-aba="mapa">Mapa</button>
+        </div>
       </div>
-      <div class="local-abas" role="tablist" aria-label="Ver o local">
-        <button type="button" role="tab" aria-selected="true" data-local-aba="rua">Fachada</button>
-        <button type="button" role="tab" aria-selected="false" data-local-aba="mapa">Mapa</button>
-      </div>
-      <p class="local-nota">Imagens do Google Maps. Arraste a foto para olhar em volta.</p>
+      <p class="local-nota">A fachada é a vista da rua do Google Maps: arraste a imagem para olhar em volta.</p>
     </div>
   </div>
 </section>
