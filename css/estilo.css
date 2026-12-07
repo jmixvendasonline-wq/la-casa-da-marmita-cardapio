@@ -509,23 +509,23 @@ button { cursor: pointer; }
 .horas .tag-hoje { margin-left: 10px; padding: 3px 9px; border-radius: 999px; background: var(--acento); color: var(--sobre-acento); font-size: 12px; font-weight: 700; }
 .chegar address { margin-top: 26px; font-size: 17px; line-height: 1.5; }
 .chegar .btn-linha { margin-top: 22px; }
-.local { display: grid; gap: 12px; align-content: start; }
-.local-palco { position: relative; border-radius: 28px; overflow: hidden; background: var(--grafite); border: 1px solid var(--linha-forte); aspect-ratio: 4 / 5; }
+/* fachada e mapa lado a lado (um embaixo do outro no celular) */
+.local { display: grid; gap: 16px; }
+.local-quadro { display: grid; gap: 10px; }
+.local-quadro figcaption { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--acento-texto); }
+.local-moldura { position: relative; border-radius: 24px; overflow: hidden; background: var(--grafite); border: 1px solid var(--linha-forte); aspect-ratio: 4 / 3; }
 .local-reserva { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 16px; padding: 24px; text-align: center; color: var(--cinza); font-size: 15px; }
 .local-reserva p { max-width: 26ch; }
-.local-palco iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; opacity: 0; visibility: hidden; transition: opacity 0.3s var(--suave); }
-.local-palco iframe.on { opacity: 1; visibility: visible; }
-/* abas flutuando sobre a imagem */
-.local-abas { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 2; display: flex; gap: 4px; padding: 5px; border-radius: 999px; background: rgba(9, 9, 10, 0.88); box-shadow: 0 10px 30px -8px rgba(0, 0, 0, 0.8); }
-.local-abas button {
-  min-height: 44px; padding: 0 22px; border-radius: 999px; border: 0; background: none; color: var(--branco); font-weight: 700; font-size: 15px;
-  transition: background-color 0.18s var(--suave), color 0.18s var(--suave);
-}
-.local-abas button[aria-selected="true"] { background: var(--acento); color: var(--sobre-acento); }
-.local-nota { font-size: 13px; color: var(--cinza); }
+.local-moldura iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 @media (min-width: 900px) {
-  .chegar-grade { grid-template-columns: 5fr 7fr; gap: 64px; align-items: stretch; }
-  .local-palco { aspect-ratio: 16 / 11; }
+  .chegar-grade { gap: 56px; }
+  .chegar-info { display: grid; grid-template-columns: 5fr 7fr; gap: 0 64px; grid-template-areas: "titulo horas" "endereco horas" "botao horas"; align-items: start; }
+  .chegar-info h2 { grid-area: titulo; }
+  .chegar-info .horas { grid-area: horas; }
+  .chegar-info address { grid-area: endereco; margin-top: 0; }
+  .chegar-info .btn-linha { grid-area: botao; justify-self: start; }
+  .local { grid-template-columns: 1fr 1fr; gap: 20px; }
+}
 }
 
 /* =========================================================================

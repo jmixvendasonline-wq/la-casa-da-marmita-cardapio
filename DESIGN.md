@@ -34,7 +34,7 @@ Não usar amarelo, creme, roxo nem degradê decorativo.
 - **Pedido:** folha escura que sobe no celular e entra pela direita no computador. O WhatsApp só abre em "Enviar pedido no WhatsApp".
 - **Conversa (verde):** botão redondo fixo e botões no fim da página, para falar com a casa sem montar pedido.
 - **Horário de agora:** etiqueta no topo com ponto vermelho (fechado) ou verde (aberto).
-- **Vitrine do local:** fachada pela vista da rua do Google Maps e, na segunda aba, o mapa.
+- **Como chegar:** fachada (vista da rua do Google Maps) e mapa lado a lado; um embaixo do outro no celular.
 
 ## Fotos
 Fundo escuro ou neutro, comida de perto, sem marcas de terceiros. As fotos atuais são provisórias (ver CREDITOS.md) e saem quando a casa mandar as próprias.

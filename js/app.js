@@ -531,14 +531,6 @@
     p = alvoP; pinta();
   }
 
-  /* ------------------------------------------------------------------ *
-   * Vitrine do local: fachada (vista da rua) e mapa
-   * ------------------------------------------------------------------ */
-  $$("[data-local-aba]").forEach((b) => b.addEventListener("click", () => {
-    $$("[data-local-aba]").forEach((x) => x.setAttribute("aria-selected", String(x === b)));
-    $$("[data-local-quadro]").forEach((q) => q.classList.toggle("on", q.dataset.localQuadro === b.dataset.localAba));
-  }));
-
   /* ------------------------------------------------------------------ */
   montaDoDia();
   montaCardapio();
