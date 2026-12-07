@@ -18,7 +18,7 @@ Quase tudo fica em **`js/cardapio.js`**:
 
 - **Cardápio do dia:** em `marmitaDoDia`, mude `data` (ano-mês-dia) e `itens`.
 - **Preços e pratos:** cada item tem `nome`, `preco` (com ponto: `19.99`) e `desc`.
-- **Fotos dos pratos:** salve a foto em `assets/fotos/` e aponte o campo `foto` do item para ela. Formato quadrado, 420 px ou mais.
+- **Fotos dos pratos:** `foto` é a miniatura da lista (quadrada, 420 px ou mais) e `fotos` é a lista da vitrine que abre ao tocar no prato (quantas quiser, 800 px ou mais). Salve em `assets/fotos/` e aponte os campos.
 - **Foto da categoria:** campo `foto` de cada categoria (proporção 4:5).
 - **Taxas de entrega e horários:** `entrega` e `horarios`, no topo do arquivo.
 - **WhatsApp:** `whatsapp`, só números, com 55 e DDD.
@@ -42,11 +42,15 @@ CREDITOS.md       origem das fotos provisórias
 
 ## Movimento
 
-- A abertura fica presa na tela e é guiada pelo scroll: a marmita gira, a tampa sai e o painel do dia entra. Só `transform` e `opacity`, com o laço parado quando nada muda.
+- A abertura fica presa na tela e é guiada pelo scroll: a marmita gira, a tampa levanta e sai, e o painel do dia entra. Só `transform` e `opacity`, com o laço parado quando nada muda.
 - Uma entrada orquestrada no carregamento (título, marmita, texto). Não há animação em laço nem itens surgindo a cada seção.
-- Toques: botões respondem ao clique, fotos dão um leve zoom com o cursor, a comanda desliza ao abrir.
+- Toques: botões respondem ao clique, fotos dão um leve zoom com o cursor, o pedido desliza ao abrir.
 - Com "reduzir movimento" ligado no aparelho, a abertura vira uma composição parada e as transições somem.
+
+## Como o pedido funciona
+
+O botão vermelho leva ao cardápio. Tocar num prato abre a vitrine dele: fotos, descrição, tamanho ou sabor e quantidade. O + coloca direto no pedido. Cada item adicionado mostra um aviso com o atalho "Ver pedido". A pessoa pode fechar o pedido e continuar escolhendo quantas vezes quiser. O WhatsApp só abre no botão "Enviar pedido no WhatsApp", com a mensagem pronta (itens, entrega ou retirada, taxa e total). Os botões verdes abrem uma conversa direta, sem pedido.
 
 ## Privacidade
 
-O site não usa cookies de rastreio nem ferramentas de terceiros, fora o mapa do Google incorporado. Nome e endereço digitados na comanda vão só para a mensagem do WhatsApp. Os itens da comanda ficam guardados no navegador da pessoa (localStorage) para ela não perder o pedido.
+O site não usa cookies de rastreio nem ferramentas de terceiros, fora o mapa do Google incorporado. Nome e endereço digitados no pedido vão só para a mensagem do WhatsApp. Os itens do pedido ficam guardados no navegador da pessoa (localStorage) para ela não perder o pedido.

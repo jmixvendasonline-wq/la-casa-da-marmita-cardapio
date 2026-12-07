@@ -11,10 +11,15 @@
 - **Lanches e pizzas:** saem só à noite ou também no almoço?
 - **Frase da casa:** "Sabor e qualidade em cada refeição!" pode ficar no site?
 
-## O que ainda falta (marcado como "A confirmar" no site)
+## Descrições escritas pela agência
+Estes itens não tinham descrição nas artes. O texto atual é o mínimo que os dados sustentam; o cliente deve revisar:
+- Marmitex Padrão, Marmitex Slim e Prato Feito (qual é a diferença de tamanho ou de montagem entre os três?).
+- Espetinho, calabresa acebolada, batata frita, torresmo e refrigerante.
+
+## O que ainda falta
 - Rua e número (o perfil do Google só tem "Perdizes - MG, 38170-000").
 - História da casa: quem cozinha, desde quando, como começou.
-- Instagram e outras redes.
+- Instagram e outras redes (é o único item que aparece no site como "a confirmar").
 - Formas de pagamento (Pix, cartão, dinheiro, troco).
 - Domínio desejado (ex.: lacasadamarmita.com.br).
 
@@ -22,10 +27,14 @@
 - **Logo** em alta resolução (vetor ou PNG grande). A atual tem 150 px.
 - **Marmita de cima, aberta**, em fundo liso e com boa luz (horizontal, 3:2). É a foto da abertura.
 - **A embalagem real fechada**, de cima, para refazer a tampa com a etiqueta.
-- **Um prato de cada item do cardápio** (quadrada, a partir de 800 px).
+- **Duas ou três fotos de cada item do cardápio** (quadradas, a partir de 800 px): o prato inteiro e um detalhe de perto. Elas aparecem na vitrine do produto.
 - **Uma foto por categoria** (vertical, 4:5).
 - **A casa:** fachada, chapa ou cozinha em ação, equipe (horizontal, 3:2).
 - Autorização de uso das fotos.
 
+## Decisões da agência nesta versão
+- A nota do Google (4,6 em 20 avaliações) não aparece no site. Se o cliente quiser mostrar, é só pedir.
+- O site não avisa que as fotos são ilustrativas.
+
 ## Sobre as fotos atuais
-Todas as fotos de comida são provisórias, de banco de imagens gratuito (lista em CREDITOS.md). A marmita da abertura é uma foto real de banco, com a tampa e a etiqueta da logo montadas por cima. O rodapé avisa que as fotos são ilustrativas.
+Todas as fotos de comida são provisórias, de banco de imagens gratuito (lista em CREDITOS.md), e precisam ser trocadas pelas da casa antes de o site ir ao ar para clientes. A marmita da abertura é uma foto real de banco, com a tampa e a etiqueta da logo montadas por cima; a comida dela não é a do cardápio do dia.
