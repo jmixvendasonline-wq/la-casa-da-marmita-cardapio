@@ -261,12 +261,17 @@ b, strong { font-weight: 700; }
 }
 .horas tr.hoje th, .horas tr.hoje td { background: var(--carvao); color: var(--farinha); font-weight: 700; }
 .horas tr.hoje th::after { content: "hoje"; margin-left: .6rem; font-size: .72rem; background: var(--molho); color: #fff; padding: .15rem .55rem; border-radius: 999px; vertical-align: .12em; }
-.onde__mapa { display: grid; gap: 1rem; }
-.quadro { position: relative; aspect-ratio: 4 / 3; border-radius: var(--raio); overflow: hidden; background: #ddd2bf; }
-.quadro iframe { width: 100%; height: 100%; border: 0; pointer-events: none; }
+.onde__mapa { display: grid; gap: 1.8rem; }
+.quadro { margin: 0; }
+.quadro figcaption { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; font-family: var(--titulos); font-weight: 600; font-size: 1.35rem; letter-spacing: -.01em; margin-bottom: .7rem; }
+.quadro figcaption .elo { font-family: var(--texto); font-size: .95rem; letter-spacing: 0; text-decoration-color: var(--molho-escuro); white-space: nowrap; }
+.quadro__janela { position: relative; aspect-ratio: 4 / 3; border-radius: var(--raio); overflow: hidden; background: #e6dac5; display: grid; place-items: center; isolation: isolate; }
+.quadro__reserva { padding: 1.5rem; text-align: center; font-weight: 600; color: #6b5f52; max-width: 22ch; }
+.quadro iframe { position: absolute; left: 0; top: 0; width: 100%; height: 100%; border: 0; pointer-events: none; }
+/* Street View: sobe e alarga o quadro para esconder o rótulo e os botões do Google, que aqui não funcionam (o toque abre o Maps). O crédito do Google, embaixo, continua à vista. */
+.quadro--rua iframe { top: -76px; height: calc(100% + 76px); width: calc(100% + 72px); }
 .quadro__capa { position: absolute; inset: 0; }
-.quadro figcaption { position: absolute; left: 1rem; top: 1rem; background: var(--carvao); color: var(--farinha); font-size: .9rem; font-weight: 600; padding: .4rem .9rem; border-radius: 999px; pointer-events: none; }
-.onde__rodape { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.2rem; margin-top: .6rem; }
+.onde__rodape { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.2rem; margin-top: .4rem; }
 address { font-style: normal; line-height: 1.5; }
 address strong { display: block; }
 address .miudo { display: block; }
@@ -333,7 +338,8 @@ address .miudo { display: block; }
   .itens { grid-template-columns: 1fr 1fr; gap: .8rem; }
   .onde__mapa { grid-template-columns: 1fr 1fr; }
   .onde__rodape { grid-column: 1 / -1; }
-  .quadro { aspect-ratio: 4 / 5; }
+  .quadro__janela { aspect-ratio: 1; }
+  .onde__mapa { gap: 1.8rem 1.2rem; }
   .cena { background: radial-gradient(70% 90% at 72% 50%, #5a0f0a 0%, #2a0806 48%, var(--carvao) 80%); }
   .onde { grid-template-columns: .8fr 1.2fr; gap: clamp(3rem, 7vw, 8rem); align-items: start; }
   .rodape { grid-template-columns: 1.4fr 1fr auto; align-items: center; padding-bottom: 3.5rem; padding-right: calc(var(--margem) + 5rem); }
